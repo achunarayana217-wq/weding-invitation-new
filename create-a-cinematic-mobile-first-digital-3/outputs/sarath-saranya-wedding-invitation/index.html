@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#210d18" />
+  <meta name="description" content="Sarath & Saranya invite you to celebrate their wedding." />
+  <!-- Change the image URL to your hosted hero image after publishing for a WhatsApp preview. -->
+  <meta property="og:title" content="Sarath & Saranya — Wedding Invitation" />
+  <meta property="og:description" content="With joyful hearts, we invite you to celebrate our forever." />
+  <meta property="og:type" content="website" />
+  <title>Sarath & Saranya | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- All invitation copy and links are kept in invitation.js for easy editing. -->
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <div class="opening" id="opening" role="button" tabindex="0" aria-label="Open the wedding invitation">
+    <div class="opening-photo"></div>
+    <div class="opening-shade"></div>
+    <div class="opening-content">
+      <p class="eyebrow">A CELEBRATION OF LOVE</p>
+      <div class="cover-flourish">✦</div>
+      <p class="cover-names"><span data-copy="groom">Sarath</span> <i>&amp;</i> <span data-copy="bride">Saranya</span></p>
+      <p class="cover-date" data-copy="weddingDateLong">31 August 2026</p>
+      <button class="open-button" type="button"><span>Tap to open</span><b>→</b></button>
+    </div>
+  </div>
+
+  <button class="sound-toggle" id="soundToggle" type="button" aria-label="Play background music" aria-pressed="false">
+    <span class="sound-icon">♫</span><span class="sound-label">Music</span>
+  </button>
+  <audio id="backgroundMusic" preload="metadata" loop><source src="assets/a-promise.mp3" type="audio/mpeg" /></audio>
+
+  <main>
+    <section class="hero section-shell">
+      <div class="hero-image" role="img" aria-label="Sarath and Saranya"></div>
+      <div class="hero-veil"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Together with their families</p>
+        <p class="script">We are getting married</p>
+        <h1><span data-copy="groom">Sarath</span><em>&amp;</em><span data-copy="bride">Saranya</span></h1>
+        <div class="gold-rule"><span></span>✦<span></span></div>
+        <p class="hero-date" data-copy="weddingDateHero">Monday · 31 August 2026</p>
+      </div>
+      <a class="scroll-cue" href="#our-story" aria-label="Scroll to discover"><span>SCROLL TO DISCOVER</span><i></i></a>
+    </section>
+
+    <section id="our-story" class="intro section-pad">
+      <p class="eyebrow reveal">AN INVITATION FROM OUR HEARTS</p>
+      <h2 class="display reveal">A new chapter,<br /><i>held in love.</i></h2>
+      <p class="intro-copy reveal">With hearts full of joy, we invite you to be part of the beginning of our forever. Your love and blessings will make our day more beautiful.</p>
+      <div class="quote-mark reveal">“</div>
+    </section>
+
+    <section class="portrait-feature section-pad">
+      <div class="portrait-frame reveal"><img src="assets/couple-portrait.jpg" alt="Sarath and Saranya together" /></div>
+      <div class="feature-note reveal"><span class="tiny-star">✦</span><p>Two souls, one<br />beautiful promise.</p></div>
+    </section>
+
+    <section class="reveal-date section-pad" id="date-reveal">
+      <div class="section-heading reveal"><p class="eyebrow">SAVE THE DATE</p><h2 class="display">A day to remember</h2></div>
+      <div class="scratch-card reveal" id="scratchCard">
+        <div class="date-underlay">
+          <span class="tiny-star">✦</span>
+          <p class="date-day" data-copy="weddingDateLarge">31 · 08 · 2026</p>
+          <p class="date-label">MONDAY · 11:40 AM TO 12:15 PM</p>
+        </div>
+        <canvas id="scratchCanvas" aria-label="Scratch this card to reveal the wedding date"></canvas>
+        <div class="scratch-hint" id="scratchHint"><span>✦</span> Scratch to reveal <span>✦</span></div>
+      </div>
+    </section>
+
+    <section class="countdown section-pad">
+      <p class="eyebrow reveal">COUNTING DOWN TO FOREVER</p>
+      <div class="timer reveal" id="timer" aria-live="polite">
+        <div><b id="days">000</b><span>Days</span></div><i>:</i><div><b id="hours">00</b><span>Hours</span></div><i>:</i><div><b id="minutes">00</b><span>Minutes</span></div><i>:</i><div><b id="seconds">00</b><span>Seconds</span></div>
+      </div>
+      <p class="timer-caption reveal">until we say <i>“I do”</i></p>
+    </section>
+
+    <section class="gallery section-pad" id="gallery">
+      <div class="section-heading reveal"><p class="eyebrow">OUR LITTLE MOMENTS</p><h2 class="display">Us, <i>in frames.</i></h2></div>
+      <div class="gallery-grid">
+        <figure class="gallery-item item-a reveal"><img src="assets/couple-bw.jpg" alt="Sarath and Saranya sharing a moment" /></figure>
+        <figure class="gallery-item item-b reveal"><img src="assets/saranya.jpg" alt="Saranya" /></figure>
+        <figure class="gallery-item item-c reveal"><img src="assets/sarath.jpg" alt="Sarath" /></figure>
+        <figure class="gallery-item item-d reveal"><img src="assets/couple-beach.jpg" alt="Sarath and Saranya at the beach" /></figure>
+      </div>
+    </section>
+
+    <section class="events section-pad" id="celebrations">
+      <p class="eyebrow reveal">THE CELEBRATIONS</p>
+      <article class="event-card reveal">
+        <span class="event-no">01</span><p class="script">The wedding</p>
+        <h3 data-copy="weddingDateShort">31 AUGUST 2026</h3>
+        <p class="event-time" data-copy="weddingTime">11:40 AM to 12:15 PM</p>
+        <div class="event-rule"></div>
+        <p class="venue" data-copy="weddingVenue">ANJU AUDITORIUM<br />UCHAKKADA, POOVAR</p>
+        <a class="map-button" id="weddingMap" target="_blank" rel="noopener" href="#">Open location <span>↗</span></a>
+      </article>
+      <article class="event-card reception reveal">
+        <span class="event-no">02</span><p class="script">Reception</p>
+        <h3 data-copy="receptionDateShort">31 AUGUST 2026</h3>
+        <div class="event-rule"></div>
+        <p class="venue" data-copy="receptionVenue">SREE BALAKRISHNA AUDITORIUM<br />THIRUMALA</p>
+        <a class="map-button" id="receptionMap" target="_blank" rel="noopener" href="#">Open location <span>↗</span></a>
+      </article>
+    </section>
+
+    <section class="closing section-shell">
+      <div class="closing-image"></div><div class="closing-veil"></div>
+      <div class="closing-content reveal">
+        <p class="eyebrow">WITH LOVE</p>
+        <p class="script">We cannot wait to celebrate</p>
+        <h2><span data-copy="groom">Sarath</span> <i>&amp;</i> <span data-copy="bride">Saranya</span></h2>
+        <div class="gold-rule"><span></span>✦<span></span></div>
+        <p class="closing-date" data-copy="weddingDateLong">31 August 2026</p>
+        <p class="made-by">MADE BY MR__OWSMM_</p>
+      </div>
+    </section>
+  </main>
+  <script src="invitation.js"></script>
+</body>
+</html>
